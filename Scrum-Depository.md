@@ -1,6 +1,7 @@
 Welcome to the Wiki-Project-3000 wiki!
 
 wiki editors
+
 What he or she has accomplished since the last Daily Scrum:
 - make a wikia page and familiarized with it
 What he or she plans to accomplish between now and the next Daily Scrum:
@@ -10,6 +11,7 @@ What is impeding progress:
 - temporary wikia site issues
 
 content editors
+
 What he or she has accomplished since the last Daily Scrum:
 - set up group on webcourses
 - set up google doc to show main focus points on style guide
@@ -19,6 +21,7 @@ What is impeding progress:
 - need a method for other teams to offer feedback or ask questions(Google comments on the doc?)
 
 content creators
+
 What he or she has accomplished since the last Daily Scrum:
 - organized how we want to cover the content
 What he or she plans to accomplish between now and the next Daily Scrum:
