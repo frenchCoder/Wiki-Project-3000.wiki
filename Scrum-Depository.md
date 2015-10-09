@@ -46,3 +46,57 @@ What is impeding progress:
 
 ### Backlog issues:  
 - all chapters assigned
+
+
+***
+
+
+## 10-9 Scrum Meeting
+
+### wiki editors
+
+What he or she has accomplished since the last Daily Scrum:  
+
+- made subsections, navigation bar with chapters listed
+- learned how to use wiki
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- will make chapter pages to add content to later
+
+What is impeding progress:  
+
+- need to know how they will be receiving the content 
+
+### content editors
+
+What he or she has accomplished since the last Daily Scrum: 
+ 
+- put doc link up in Webcourses group
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- plan delivery process of content to wiki editors
+- take peoples critiques and fix wiki manual
+
+What is impeding progress:  
+
+- did not communicate well to get people to join the group and see our link
+
+### content creators
+
+What he or she has accomplished since the last Daily Scrum:  
+
+- decided on a protocol to assign chapters
+- created collaboration excel sheet 
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- send collaboration file for people in other groups to choose chapters
+ 
+What is impeding progress:  
+
+- getting collaboration on webcourses to work as expected
+
+### Backlog issues:  
+- will need to produce content in 2 different places, each person will have to turn in the chapters that they do and also put it in the wiki
