@@ -100,3 +100,58 @@ What is impeding progress:
 
 ### Backlog issues:  
 - will need to produce content in 2 different places, each person will have to turn in the chapters that they do and also put it in the wiki
+
+
+
+***
+
+
+## 10-12 Scrum Meeting
+
+### wiki editors
+
+What he or she has accomplished since the last Daily Scrum:  
+
+- made empty chapter pages 
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- add About section, TOC, suggested readings page
+
+What is impeding progress:  
+
+- 
+
+### content editors
+
+What he or she has accomplished since the last Daily Scrum: 
+ 
+- got information from wiki editors
+- manual is stable
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- finish template
+
+What is impeding progress:  
+
+- not getting critiques from other teams on manual
+
+### content creators
+
+What he or she has accomplished since the last Daily Scrum:  
+
+- sent collaboration file for people to list preferred chapters
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- post template and example of reviews
+- make protocol for grading review
+ 
+What is impeding progress:  
+
+
+
+### Backlog issues:  
+- will need to produce content in 2 different places, each person will have to turn in the chapters that they do and also put it in the wiki
+- look at mobile layout
