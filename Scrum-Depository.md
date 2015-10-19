@@ -155,3 +155,61 @@ What is impeding progress:
 ### Backlog issues:  
 - will need to produce content in 2 different places, each person will have to turn in the chapters that they do and also put it in the wiki
 - look at mobile layout
+
+
+
+***
+
+
+## 10-19 Scrum Meeting
+
+### wiki editors
+
+What he or she has accomplished since the last Daily Scrum:  
+
+- added About section, TOC, suggested readings page
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- start filling out About section, tackle mobile and color design, how to edit mobile(write documentation on how to do it)
+
+What is impeding progress:  
+
+- whose job is it to do links and references on wiki pages? wiki or content editors?
+- conflicting information on templates from content producers and editors
+
+### content editors
+
+What he or she has accomplished since the last Daily Scrum: 
+ 
+- finish template
+- uploaded template to every chapter page before submission
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- work with content producers to merge and finalize templates
+
+What is impeding progress:  
+
+- 
+
+### content creators
+
+What he or she has accomplished since the last Daily Scrum:  
+
+- posted template and examples of reviews
+- made examples of graded reviews
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- create a comprehensive grading rubric(tool to allow everyone to produce better work, what worked and what did not)
+- in examples, show how they are graded with the rubric
+- additional examples
+ 
+What is impeding progress:  
+
+
+### Backlog issues:  
+- entries need quote sandwich: Lead in to quote and then explain why it is important
+- entries must evaluate how chapter affects digital writing(value for digital writing)
+- when users get full access to edit content in the wiki
