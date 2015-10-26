@@ -213,3 +213,68 @@ What is impeding progress:
 - entries need quote sandwich: Lead in to quote and then explain why it is important
 - entries must evaluate how chapter affects digital writing(value for digital writing)
 - when users get full access to edit content in the wiki
+
+
+
+***
+
+
+## 10-26 Scrum Meeting
+
+### wiki editors
+
+What he or she has accomplished since the last Daily Scrum:  
+
+- put in background and changed colors
+- found that mobile design works for iOS and Android(content is translated, but not design)
+- found that no one should add tables to a page
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- develop content to put on the homepage
+- put page template on the home page
+
+What is impeding progress:  
+
+
+
+### content editors
+
+What he or she has accomplished since the last Daily Scrum: 
+ 
+- no collaboration with content producers
+- fixed template on wiki to match original content producers template
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- give link to wiki editors of template to put on front page
+- collab with content creators
+- look at copyright stuff in terms of use for wiki
+- look at reference format in style guide
+
+What is impeding progress:  
+
+- 
+
+### content creators
+
+What he or she has accomplished since the last Daily Scrum:  
+
+- create a comprehensive grading rubric(tool to allow everyone to produce better work, what worked and what did not)
+- in examples, show how they are graded with the rubric
+- additional examples
+
+What he or she plans to accomplish between now and the next Daily Scrum:  
+
+- collab with content editors
+ 
+What is impeding progress:  
+
+- how to do references?
+- 
+
+### Backlog issues:  
+- entries need quote sandwich: Lead in to quote and then explain why it is important
+- entries must evaluate how chapter affects digital writing(value for digital writing)
+- entries can have images, must be properly cited
+- when users get full access to edit content in the wiki
